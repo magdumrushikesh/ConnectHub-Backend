@@ -1,0 +1,65 @@
+# Maven / Gradle Build Directories
+target/
+build/
+.gradle/
+out/
+bin/
+
+# Exclude Maven wrapper JAR (though executable mvnw is usually tracked, the binary wrapper jar can be downloaded on build or kept, standard gitignore templates ignore it but let maven wrapper use it; we'll ignore it as is standard or as originally specified)
+.mvn/wrapper/maven-wrapper.jar
+
+# Keep directory structure but ignore nested build files
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Spring Boot Local Configurations & Secrets
+.env
+.env.local
+*.env
+application-local.properties
+application-dev.properties
+# (Keep general application.properties, but ignore customized local settings)
+
+# Logs
+*.log
+logs/
+
+# Eclipse / Spring Tool Suite (STS)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
